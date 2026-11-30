@@ -1,20 +1,20 @@
 # IG Tracker - přehled sledujících
 
-_Poslední aktualizace: 2026-11-02_
+_Poslední aktualizace: 2026-11-30_
 
 | Účet | Typ | Datum | Sledující | Změna |
 |---|---|---|---|---|
-| a69_architekti | foreign | 2026-11-01 | 2856 | +322 |
-| a8000.cz | foreign | 2026-11-01 | 4831 | +76 |
-| adns.architekti | foreign | 2026-11-01 | 1411 | -4 |
-| adr_architects | foreign | 2026-11-01 | 3464 | +172 |
-| atelier_ra15 | foreign | 2026-11-01 | 1932 | +126 |
-| chybikkristof | foreign | 2026-11-01 | 20809 | +704 |
-| cmcarchitects | own | 2026-11-01 | 2226 | +44 |
-| dam.architekti | foreign | 2026-11-01 | 2773 | +20 |
-| editarchitects | foreign | 2026-11-01 | 7960 | +176 |
-| jakub_cigler_architekti | foreign | 2026-11-01 | 2241 | +68 |
-| ova_architekti | foreign | 2026-11-01 | 7403 | +282 |
-| qartaarch | foreign | 2026-11-01 | 2157 | +33 |
-| studio_perspektiv | foreign | 2026-11-01 | 7516 | +376 |
-| upstructure_architects | foreign | 2026-11-01 | 1146 | (první záznam) |
+| a69_architekti | foreign | 2026-12-01 | 2904 | +48 |
+| a8000.cz | foreign | 2026-12-01 | 4853 | +22 |
+| adns.architekti | foreign | 2026-12-01 | 1414 | +3 |
+| adr_architects | foreign | 2026-12-01 | 3483 | +19 |
+| atelier_ra15 | foreign | 2026-12-01 | 1981 | +49 |
+| chybikkristof | foreign | 2026-12-01 | 21689 | +880 |
+| cmcarchitects | own | 2026-12-01 | 2233 | +7 |
+| dam.architekti | foreign | 2026-12-01 | 2781 | +8 |
+| editarchitects | foreign | 2026-12-01 | 8029 | +69 |
+| jakub_cigler_architekti | foreign | 2026-12-01 | 2291 | +50 |
+| ova_architekti | foreign | 2026-12-01 | 7526 | +123 |
+| qartaarch | foreign | 2026-12-01 | 2172 | +15 |
+| studio_perspektiv | foreign | 2026-12-01 | 8015 | +499 |
+| upstructure_architects | foreign | 2026-12-01 | 1580 | +434 |
