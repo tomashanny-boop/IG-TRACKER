@@ -1,6 +1,6 @@
 # IG Tracker - přehled sledujících
 
-_Poslední aktualizace: 2026-11-30_
+_Poslední aktualizace: 2026-12-02_
 
 | Účet | Typ | Datum | Sledující | Změna |
 |---|---|---|---|---|
